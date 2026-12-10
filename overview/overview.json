@@ -9,7 +9,7 @@
   "problem": "Recommendation feeds keep showing you more of the same.",
   "stats": [
     { "value": "8,000+", "label": "titles: the whole Netflix US catalog" },
-    { "value": "10", "label": "reasons to say not interested" },
+    { "value": "10", "label": "reasons to categorize your interest" },
     { "value": "0", "label": "popularity or trending influencing" }
   ],
 
