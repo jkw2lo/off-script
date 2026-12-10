@@ -10,7 +10,7 @@
   "stats": [
     { "value": "8,000+", "label": "titles: the whole Netflix US catalog" },
     { "value": "10", "label": "reasons to say not interested" },
-    { "value": "0", "label": "popularity or trending data used" }
+    { "value": "0", "label": "popularity or trending influencing" }
   ],
 
   "features": [
