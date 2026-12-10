@@ -1,7 +1,7 @@
 {
   "version": 3,
   "name": "Off Script",
-  "tagline": "A Netflix picker",
+  "tagline": "No more \"there's nothing to watch\"",
   "pitch": "One big button picks a random title from all of Netflix US, and learns what you don't want, not what's trending.",
   "accent": "#d98a1f",
   "status": "Live",
